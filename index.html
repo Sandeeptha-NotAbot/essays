@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio | Essays</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600&family=Inter:wght@300;400&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --bg-color: #F9F8F6; /* Warm off-white/cream */
+            --text-main: #2C2C2C; /* Soft charcoal instead of pure black */
+            --accent: #8E8271;    /* Muted taupe/gold */
+            --border: #E0DDD7;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            min-height: 100vh;
+            margin: 0;
+            letter-spacing: 0.02em;
+        }
+
+        header {
+            text-align: center;
+            margin-bottom: 4rem;
+        }
+
+        h1 {
+            font-family: 'Playfair Display', serif;
+            font-weight: 400;
+            font-size: 2.5rem;
+            margin-bottom: 0.5rem;
+            text-transform: lowercase; /* Subtle, modern touch */
+            font-style: italic;
+        }
+
+        .subtitle {
+            font-size: 0.9rem;
+            text-transform: uppercase;
+            letter-spacing: 0.2rem;
+            color: var(--accent);
+        }
+
+        .button-container {
+            display: flex;
+            flex-direction: column; /* Stacked look is often more "editorial" */
+            gap: 1.5rem;
+            width: 100%;
+            max-width: 300px;
+        }
+
+        .btn {
+            padding: 1.2rem;
+            font-size: 0.85rem;
+            font-weight: 400;
+            text-decoration: none;
+            color: var(--text-main);
+            text-align: center;
+            border: 1px solid var(--border);
+            background: transparent;
+            transition: all 0.4s ease;
+            letter-spacing: 0.1rem;
+            text-transform: uppercase;
+        }
+
+        .btn:hover {
+            border-color: var(--text-main);
+            background-color: #ffffff;
+            letter-spacing: 0.15rem; /* Subtle expansion effect */
+        }
+
+        footer {
+            position: absolute;
+            bottom: 2rem;
+            font-size: 0.7rem;
+            color: var(--accent);
+            letter-spacing: 0.1rem;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Reflections</h1>
+        <div class="subtitle">Academic Portfolio</div>
+    </header>
+
+    <div class="button-container">
+        <a href="ethics-essay.pdf" target="_blank" class="btn">Ethics Essay</a>
+        <a href="cumulative-reflection.pdf" target="_blank" class="btn">Cumulative Reflection</a>
+        <a href="gen-ed-reflection.pdf" target="_blank" class="btn">Gen Ed Reflection</a>
+    </div>
+
+    <footer>EST. 2026</footer>
+
+</body>
+</html>
